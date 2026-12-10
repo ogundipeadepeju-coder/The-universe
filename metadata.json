@@ -1,0 +1,10 @@
+{
+  "name": "Terrace Commons",
+  "description": "An online 3D social life world featuring customizable articulated avatars, real-time voice communication, and expressive life animations.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
